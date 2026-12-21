@@ -276,6 +276,15 @@
                 "Apple Music": "https://music.apple.com/ph/album/ngc-6357-pismis-24-1-single/6810299421",
                 "Spotify": "https://open.spotify.com/album/6pSP6WAuLHP2A16TtvB4yp"
             }
+        },
+
+        {
+            "name": "knowledge will be our undoing",
+            "code": "knowledge-undoing",
+            "releaseType": "Single",
+            "artist": "chz",
+            "releaseYear": 2026,
+            "genre": "Breakcore / Jungle"
         }
     ]
 }
