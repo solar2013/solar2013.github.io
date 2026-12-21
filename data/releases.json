@@ -284,7 +284,14 @@
             "releaseType": "Single",
             "artist": "chz",
             "releaseYear": 2026,
-            "genre": "Breakcore / Jungle"
+            "genre": "Breakcore / Jungle",
+            "services": {
+                "SoundCloud": "https://soundcloud.com/solar2013_chz/knowledge-will-be-our-undoing",
+                "Deezer": "https://www.deezer.com/en/album/1171204482",
+                "YouTube Music": "https://music.youtube.com/playlist?list=OLAK5uy_lz5YztjTZ9Q6PVVfCvfkC7JxGnuXPAjLk",
+                "Apple Music": "https://music.apple.com/ph/album/knowledge-will-be-our-undoing-single/6848124463",
+                "Spotify": "https://open.spotify.com/album/09mR2kpTqtfeM2sDhVTxoX"
+            }
         }
     ]
 }
